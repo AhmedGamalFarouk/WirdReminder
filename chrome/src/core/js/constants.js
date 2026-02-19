@@ -10,7 +10,8 @@ const DEFAULT_CONFIG = {
   EVENING_HOUR: 20,
   THEME: 'light',
   LANGUAGE: 'ar',
-  PROGRESSION_NAME: ''
+  PROGRESSION_NAME: '',
+  ENABLE_TRANSITIONS: true
 };
 
 /**
@@ -108,6 +109,17 @@ const VIEWS = {
   SETTINGS: 'settings-view',
   CREDITS: 'credits-view'
 };
+/**
+ * Ordered list of main view IDs — used to determine slide direction
+ */
+const VIEW_ORDER = [
+  'today-view',
+  'progress-view',
+  'calendar-view',
+  'settings-view',
+  'credits-view'
+];
+
 // Expose to window for use in other modules
 window.DEFAULT_CONFIG = DEFAULT_CONFIG;
 window.PRIORITY = PRIORITY;
@@ -119,3 +131,4 @@ window.THEMES = THEMES;
 window.LANGUAGES = LANGUAGES;
 window.ITEM_STATUS = ITEM_STATUS;
 window.VIEWS = VIEWS;
+window.VIEW_ORDER = VIEW_ORDER;
